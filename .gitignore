@@ -1,0 +1,13 @@
+/bin/
+/obj/
+/.vs/
+/_backup/
+/*.log
+/WGGrappleGun-*.zip
+/GrappleGunBundle/Library/
+/GrappleGunBundle/Logs/
+/GrappleGunBundle/Temp/
+/GrappleGunBundle/UserSettings/
+__pycache__/
+*.user
+*.suo

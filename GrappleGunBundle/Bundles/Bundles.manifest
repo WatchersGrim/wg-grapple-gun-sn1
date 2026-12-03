@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 3391734645
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: grapplegun
+      Dependencies: {}
