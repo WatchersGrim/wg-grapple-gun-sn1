@@ -20,12 +20,12 @@ Requires Prawn Suit grapple arm attachment blueprint before being able to build 
 Build recipe: Prawn Suit grapple arm + 1x Battery + 2x Magnetite
 
 # Requirements
-Nautilus API
-Tobey's BepInEx Pack
-BepInEx Tweaks (Optional)
-Subnautica Mod Manager(Optional but highly recommended)
+- Nautilus API
+- Tobey's BepInEx Pack
+- BepInEx Tweaks (Optional)
+- Subnautica Mod Manager(Optional but highly recommended)
 
 # Shout outs
-Kallie23
-Toebeann
-Multiple members from the Subnautica Modding Discord!
+- Kallie23
+- Toebeann
+- Multiple members from the Subnautica Modding Discord!
